@@ -1,0 +1,31 @@
+Coffee Ordering App – Lab 6
+Design System
+
+COLOURS
+  Primary     #6F4E37   Buttons, highlights, bottom navigation bar
+  Background  #FFF8F0   Screen and card background
+  Text        #2B2B2B   Headings and text
+  Error       #D64545   Error borders and error messages
+  Success     #3A9D5D   Success messages, completed status
+
+TYPOGRAPHY (Poppins, Google Fonts)
+  H1       24  Bold       Screen titles
+  H2       18  SemiBold   Product names, section titles
+  Body     14  Regular    Normal text
+  Caption  12  Regular    Small notes
+
+COMPONENTS
+  Button / Primary  – main action buttons
+  Product Card      – photo, name, price, + button (Menu)
+  Input Field       – Login and Profile, with red-border error variant
+  Bottom Nav Bar    – Menu / Cart / Orders / Profile, active tab in bold
+  Category Chip     – filled = selected, outlined = not selected
+  Success Toast     – green notification (Confirmation, Employee Orders – Updated)
+
+LAYOUT RULES
+  Frame size: 390 x 844 px (iPhone 13/14)
+  24 px side margins on all screens
+  Auto Layout for lists, cards and buttons
+  Corner radius 12–20 px for cards, buttons and inputs
+  Two-column card grid on the Menu screen
+  No bottom bar in the checkout flow (Order Summary, Payment, Confirmation)

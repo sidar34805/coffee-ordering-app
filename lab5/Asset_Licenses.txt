@@ -1,0 +1,19 @@
+Coffee Ordering App – Lab 6
+Asset Sources and Licences
+
+PHOTOS (Unsplash – Unsplash License, free to use)
+  Latte          – Photo by Nathan Dumlao on Unsplash
+  Cappuccino     – Photo by Haberdoedas on Unsplash
+  Espresso       – Photo by Nathan Dumlao on Unsplash
+  Iced Latte     – Photo by Nathan Dumlao on Unsplash
+  Welcome (café) – Photo by Aleksandra Dementeva on Unsplash
+  Licence: https://unsplash.com/license
+
+FONT
+  Poppins – Google Fonts (SIL Open Font License 1.1)
+
+ICONS AND UI COMPONENTS
+  No icon pack or UI kit was used. All components and icons were created by hand in Figma.
+
+AI FEATURES
+  Figma AI features (Agents, Prototype with Agent, Remove background, Edit with prompt) were not used.
